@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0904-fruit-into-baskets) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Hash Table
 |  |
 | ------- |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0904-fruit-into-baskets) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Union-Find
 |  |
 | ------- |
@@ -46,12 +48,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0049-group-anagrams) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Two Pointers
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0042-trapping-rain-water) |
 | [0567-permutation-in-string](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0567-permutation-in-string) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Greedy
 |  |
 | ------- |
