@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0014-longest-common-prefix) |
 | [0042-trapping-rain-water](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0128-longest-consecutive-sequence) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0049-group-anagrams) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0567-permutation-in-string) |
@@ -79,4 +81,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0904-fruit-into-baskets) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
