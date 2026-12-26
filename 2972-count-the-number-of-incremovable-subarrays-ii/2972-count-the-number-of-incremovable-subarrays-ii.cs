@@ -1,39 +1,33 @@
 public class Solution {
     public long IncremovableSubarrayCount(int[] nums) {
-        int n = nums.Length;
-        if (n == 0) return 1;
-        if (n == 1) return 1;
-
-        int leftEnd = 0;
-        while (leftEnd + 1 < n && nums[leftEnd] < nums[leftEnd + 1]) {
-            leftEnd++;
+        int N = nums.Length;
+        // Console.Write(" N : " + N);
+        int left = 0;
+        while(left + 1 < N && nums[left] < nums[left+1]){
+            left++;
         }
-
-        // Whole array is strictly increasing: every non-empty subarray is valid.
-        if (leftEnd == n - 1) {
-            return (long)n * (n + 1) / 2;
+        // Console.Write(" l : " + left);
+        if(left == N-1){return (long)N * (N + 1) / 2;}
+        int right = N-1;
+        while(right - 1 > 0 && nums[right-1] < nums[right]){
+            right--;
         }
-
-        int rightStart = n - 1;
-        while (rightStart - 1 >= 0 && nums[rightStart - 1] < nums[rightStart]) {
-            rightStart--;
-        }
-
-        long answer = 0;
-        int r = rightStart;
-
-        // L = -1 means empty prefix; L = 0..leftEnd means keeping nums[0..L].
-        for (int l = -1; l <= leftEnd; l++) {
-            if (l >= 0) {
-                while (r < n && nums[r] <= nums[l]) {
-                    r++;
+        // Console.Write(" R : " + right);
+        long ans = 0;
+        for(int l=-1; l<=left; l++){
+            if(l >= 0){
+                while(right < N && nums[l] >= nums[right]){
+                    right++;
                 }
             }
-            // Valid right starts are r, r+1, ..., n-1 (count = n - r),
-            // plus n (empty suffix, i.e., removing everything from l+1 to n-1).
-            answer += (n - r) + 1;
+            // why this formula (l = 0, r = 7, N = 10)
+            // [0+1 ... 7-1][0+1 .... 7][0+1 .... 8][0+1 ... 9] : total = 4
+            // N-r = (10 - 7) = 3 + 1(l+1 ... r-1)
+            ans = ans + (N-right)+1;
+            // Console.Write(" l : " + l);
+            // Console.Write(" R : " + right);
+            // Console.Write(" Ans : " + ans);
         }
-
-        return answer;
+        return ans;
     }
 }
