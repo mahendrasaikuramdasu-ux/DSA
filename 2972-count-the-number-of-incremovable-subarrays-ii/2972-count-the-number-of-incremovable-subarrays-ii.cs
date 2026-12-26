@@ -7,7 +7,7 @@ public class Solution {
             left++;
         }
         // Console.Write(" l : " + left);
-        if(left == N-1){return (long)N * (N + 1) / 2;}
+        if(left == N-1){return ((long)N * (N + 1)) / 2;}
         int right = N-1;
         while(right - 1 > 0 && nums[right-1] < nums[right]){
             right--;
