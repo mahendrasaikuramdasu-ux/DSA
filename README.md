@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0904-fruit-into-baskets) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2972-count-the-number-of-incremovable-subarrays-ii](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/2972-count-the-number-of-incremovable-subarrays-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0042-trapping-rain-water) |
 | [0567-permutation-in-string](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0567-permutation-in-string) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2972-count-the-number-of-incremovable-subarrays-ii](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/2972-count-the-number-of-incremovable-subarrays-ii) |
 ## Greedy
 |  |
 | ------- |
@@ -85,4 +87,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0014-longest-common-prefix) |
+## Binary Search
+|  |
+| ------- |
+| [2972-count-the-number-of-incremovable-subarrays-ii](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/2972-count-the-number-of-incremovable-subarrays-ii) |
 <!---LeetCode Topics End-->
