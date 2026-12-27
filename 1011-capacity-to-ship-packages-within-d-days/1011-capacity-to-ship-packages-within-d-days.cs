@@ -34,7 +34,7 @@ public class Solution {
         // print("least", least);
         // print("high", highest);
         while(least <= highest){
-            int mid = (highest + least)/2;
+            int mid = ((highest - least)/2)+least;
             // print("mid", mid);
             bool isFit = checkMid(mid, N, days, ref weights);
             if(isFit == true){
