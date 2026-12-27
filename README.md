@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0992-subarrays-with-k-different-integers) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2972-count-the-number-of-incremovable-subarrays-ii](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/2972-count-the-number-of-incremovable-subarrays-ii) |
 ## Hash Table
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [2972-count-the-number-of-incremovable-subarrays-ii](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/2972-count-the-number-of-incremovable-subarrays-ii) |
 ## Counting
 |  |
