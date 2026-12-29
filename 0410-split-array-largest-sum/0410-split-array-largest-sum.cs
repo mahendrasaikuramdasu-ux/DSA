@@ -39,9 +39,9 @@ public class Solution {
         long ans = 0;
         while(L <= H){
             long M = (L + (H - L)/2);
-            print("L", L);
-            print("H", H);
-            printL("M", M);
+            // print("L", L);
+            // print("H", H);
+            // printL("M", M);
             int isFit = subarrayFit(M, k, N, nums);
             if(isFit >= 1){
                 ans = M;
