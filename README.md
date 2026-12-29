@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0042-trapping-rain-water) |
 | [0338-counting-bits](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0338-counting-bits) |
+| [0410-split-array-largest-sum](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0410-split-array-largest-sum) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0260-single-number-iii](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0260-single-number-iii) |
+| [0410-split-array-largest-sum](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0410-split-array-largest-sum) |
 | [0525-contiguous-array](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0904-fruit-into-baskets) |
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0011-container-with-most-water) |
+| [0410-split-array-largest-sum](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0410-split-array-largest-sum) |
 ## Stack
 |  |
 | ------- |
@@ -78,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0410-split-array-largest-sum) |
 | [0525-contiguous-array](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0560-subarray-sum-equals-k) |
 ## Sliding Window
@@ -94,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0410-split-array-largest-sum) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [2972-count-the-number-of-incremovable-subarrays-ii](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/2972-count-the-number-of-incremovable-subarrays-ii) |
 ## Counting
