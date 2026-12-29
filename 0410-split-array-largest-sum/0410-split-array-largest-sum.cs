@@ -1,23 +1,20 @@
 public class Solution {
 
-    private int subarrayFit(long M, int K, int N, int[] nums){
+    private bool subarrayFit(long M, int K, int N, int[] nums){
         long split = M;
         for(int i=0; i<N; i++){
             int item = nums[i];
             split -= item;
             while(split < 0){
                 if(K <= 1){
-                    return 0;
+                    return false;
                 }
                 split = M;
                 K--;
                 split -= item;
             }
         }
-        if(K > 1){
-            return K;
-        }
-        return 1;
+        return true;
     }
 
     private void print(string str, long v){
@@ -42,15 +39,11 @@ public class Solution {
             // print("L", L);
             // print("H", H);
             // printL("M", M);
-            int isFit = subarrayFit(M, k, N, nums);
-            if(isFit >= 1){
+            bool isFit = subarrayFit(M, k, N, nums);
+            if(isFit == true){
                 ans = M;
                 H = M-1;
             }
-            // else if(isFit > 1){
-            //     H = M-1;
-            //     ans = M;
-            // }
             else{
                 L = M + 1;
             }
