@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0042-trapping-rain-water) |
+| [0143-reorder-list](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0143-reorder-list) |
 | [0567-permutation-in-string](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0567-permutation-in-string) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2972-count-the-number-of-incremovable-subarrays-ii](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/2972-count-the-number-of-incremovable-subarrays-ii) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0042-trapping-rain-water) |
+| [0143-reorder-list](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0143-reorder-list) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -105,4 +107,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0992-subarrays-with-k-different-integers) |
+## Linked List
+|  |
+| ------- |
+| [0143-reorder-list](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0143-reorder-list) |
+## Recursion
+|  |
+| ------- |
+| [0143-reorder-list](https://github.com/mahendrasaikuramdasu-ux/DSA/tree/master/0143-reorder-list) |
 <!---LeetCode Topics End-->
